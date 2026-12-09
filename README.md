@@ -7,19 +7,19 @@
 All my current work, in detail, is in my [Open Source Workbench](https://c5m.ca/oss).
 
 <!--ACTIVITY:START-->
-_Last 30 days: **170** commits, **75** PRs, **80** issues (+14 private contributions)_
+_Last 30 days: **164** commits, **72** PRs, **78** issues (+31 private contributions)_
 
 ![Weekly activity: commits, PRs and issues](assets/activity.svg)
 
 | Project | Commits | PRs | Issues | Last active |
 |---|---:|---:|---:|---|
-| [fboucher/n8n-nodes-bdp](https://github.com/fboucher/n8n-nodes-bdp) | 97 | 31 | 31 | 6 days ago |
-| [fboucher/bdp-mcp-community](https://github.com/fboucher/bdp-mcp-community) | 2 | 12 | 19 | 4 days ago |
-| [fboucher/NoteBookmark](https://github.com/fboucher/NoteBookmark) | 4 | 12 | 13 | 4 days ago |
-| [fboucher/behind-my-cloud](https://github.com/fboucher/behind-my-cloud) | 30 | 4 | 0 | yesterday |
-| [fboucher/se-ai-devkit](https://github.com/fboucher/se-ai-devkit) | 9 | 6 | 1 | 12 days ago |
+| [fboucher/n8n-nodes-bdp](https://github.com/fboucher/n8n-nodes-bdp) | 97 | 31 | 31 | 7 days ago |
+| [fboucher/bdp-mcp-community](https://github.com/fboucher/bdp-mcp-community) | 2 | 12 | 19 | 5 days ago |
+| [fboucher/NoteBookmark](https://github.com/fboucher/NoteBookmark) | 3 | 9 | 13 | 5 days ago |
+| [fboucher/behind-my-cloud](https://github.com/fboucher/behind-my-cloud) | 30 | 4 | 0 | 2 days ago |
+| [fboucher/se-ai-devkit](https://github.com/fboucher/se-ai-devkit) | 9 | 6 | 1 | 13 days ago |
 
-<sub>Updated 2026-12-08 by a GitHub Action</sub>
+<sub>Updated 2026-12-09 by a GitHub Action</sub>
 <!--ACTIVITY:END-->
 
 Looking for a nice and fun project to be involve? Look this project I'm looking for help!
