@@ -53,11 +53,11 @@
 <text class="a" x="517.0" y="224" text-anchor="middle">Nov 09</text>
 <rect class="bar" x="566.1" y="189.2" width="28.5" height="18.8" rx="2"><title>Week of Nov 16: 10 commits</title></rect>
 <text class="a" x="580.3" y="224" text-anchor="middle">Nov 16</text>
-<rect class="bar" x="629.4" y="144.2" width="28.5" height="63.8" rx="2"><title>Week of Nov 23: 34 commits</title></rect>
+<rect class="bar" x="629.4" y="136.8" width="28.5" height="71.2" rx="2"><title>Week of Nov 23: 38 commits</title></rect>
 <text class="a" x="643.7" y="224" text-anchor="middle">Nov 23</text>
 <rect class="bar" x="692.8" y="127.4" width="28.5" height="80.6" rx="2"><title>Week of Nov 30: 43 commits</title></rect>
 <text class="a" x="707.0" y="224" text-anchor="middle">Nov 30</text>
-<rect class="bar" x="756.1" y="208.0" width="28.5" height="0.0" rx="2"><title>Week of Dec 07: 0 commits</title></rect>
+<rect class="bar" x="756.1" y="204.2" width="28.5" height="3.8" rx="2"><title>Week of Dec 07: 2 commits</title></rect>
 <text class="a" x="770.3" y="224" text-anchor="middle">Dec 07</text>
 <polyline class="pr" points="73.7,208.0 137.0,208.0 200.3,208.0 263.7,193.0 327.0,200.5 390.3,155.5 453.7,178.0 517.0,99.2 580.3,204.2 643.7,148.0 707.0,121.8 770.3,196.8"/>
 <circle class="dpr" cx="73.7" cy="208.0" r="3"><title>Week of Sep 21: 0 PRs</title></circle>
@@ -72,17 +72,17 @@
 <circle class="dpr" cx="643.7" cy="148.0" r="3"><title>Week of Nov 23: 16 PRs</title></circle>
 <circle class="dpr" cx="707.0" cy="121.8" r="3"><title>Week of Nov 30: 23 PRs</title></circle>
 <circle class="dpr" cx="770.3" cy="196.8" r="3"><title>Week of Dec 07: 3 PRs</title></circle>
-<polyline class="is" points="73.7,208.0 137.0,208.0 200.3,208.0 263.7,208.0 327.0,208.0 390.3,193.0 453.7,144.2 517.0,99.2 580.3,208.0 643.7,61.8 707.0,170.5 770.3,204.2"/>
+<polyline class="is" points="73.7,208.0 137.0,208.0 200.3,208.0 263.7,208.0 327.0,208.0 390.3,208.0 453.7,148.0 517.0,99.2 580.3,208.0 643.7,61.8 707.0,170.5 770.3,185.5"/>
 <circle class="dis" cx="73.7" cy="208.0" r="3"><title>Week of Sep 21: 0 issues</title></circle>
 <circle class="dis" cx="137.0" cy="208.0" r="3"><title>Week of Sep 28: 0 issues</title></circle>
 <circle class="dis" cx="200.3" cy="208.0" r="3"><title>Week of Oct 05: 0 issues</title></circle>
 <circle class="dis" cx="263.7" cy="208.0" r="3"><title>Week of Oct 12: 0 issues</title></circle>
 <circle class="dis" cx="327.0" cy="208.0" r="3"><title>Week of Oct 19: 0 issues</title></circle>
-<circle class="dis" cx="390.3" cy="193.0" r="3"><title>Week of Oct 26: 4 issues</title></circle>
-<circle class="dis" cx="453.7" cy="144.2" r="3"><title>Week of Nov 02: 17 issues</title></circle>
+<circle class="dis" cx="390.3" cy="208.0" r="3"><title>Week of Oct 26: 0 issues</title></circle>
+<circle class="dis" cx="453.7" cy="148.0" r="3"><title>Week of Nov 02: 16 issues</title></circle>
 <circle class="dis" cx="517.0" cy="99.2" r="3"><title>Week of Nov 09: 29 issues</title></circle>
 <circle class="dis" cx="580.3" cy="208.0" r="3"><title>Week of Nov 16: 0 issues</title></circle>
 <circle class="dis" cx="643.7" cy="61.8" r="3"><title>Week of Nov 23: 39 issues</title></circle>
 <circle class="dis" cx="707.0" cy="170.5" r="3"><title>Week of Nov 30: 10 issues</title></circle>
-<circle class="dis" cx="770.3" cy="204.2" r="3"><title>Week of Dec 07: 1 issues</title></circle>
+<circle class="dis" cx="770.3" cy="185.5" r="3"><title>Week of Dec 07: 6 issues</title></circle>
 </svg>
