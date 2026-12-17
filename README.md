@@ -7,19 +7,19 @@
 All my current work, in detail, is in my [Open Source Workbench](https://c5m.ca/oss).
 
 <!--ACTIVITY:START-->
-_Last 30 days: **94** commits, **44** PRs, **57** issues (+62 private contributions)_
+_Last 30 days: **136** commits, **59** PRs, **61** issues (+62 private contributions)_
 
 ![Weekly activity: commits, PRs and issues](assets/activity.svg)
 
 | Project | Commits | PRs | Issues | Last active |
 |---|---:|---:|---:|---|
-| [fboucher/n8n-nodes-bdp](https://github.com/fboucher/n8n-nodes-bdp) | 34 | 12 | 9 | 14 days ago |
-| [fboucher/bdp-mcp-community](https://github.com/fboucher/bdp-mcp-community) | 2 | 12 | 19 | 12 days ago |
-| [fboucher/behind-my-cloud](https://github.com/fboucher/behind-my-cloud) | 32 | 4 | 0 | 4 days ago |
-| [fboucher/NoteBookmark](https://github.com/fboucher/NoteBookmark) | 1 | 4 | 7 | 7 days ago |
-| [fboucher/AzUrlShortener](https://github.com/fboucher/AzUrlShortener) | 11 | 3 | 3 | 5 days ago |
+| [fboucher/bdp-mcp-community](https://github.com/fboucher/bdp-mcp-community) | 44 | 17 | 19 | yesterday |
+| [fboucher/n8n-nodes-bdp](https://github.com/fboucher/n8n-nodes-bdp) | 34 | 12 | 9 | 15 days ago |
+| [fboucher/behind-my-cloud](https://github.com/fboucher/behind-my-cloud) | 32 | 4 | 0 | 5 days ago |
+| [fboucher/2d6-dungeon-app](https://github.com/fboucher/2d6-dungeon-app) | 0 | 10 | 3 | yesterday |
+| [fboucher/AzUrlShortener](https://github.com/fboucher/AzUrlShortener) | 11 | 3 | 4 | yesterday |
 
-<sub>Updated 2026-12-16 by a GitHub Action</sub>
+<sub>Updated 2026-12-17 by a GitHub Action</sub>
 <!--ACTIVITY:END-->
 
 Looking for a nice and fun project to be involve? Look this project I'm looking for help!
