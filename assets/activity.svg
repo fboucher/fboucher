@@ -19,59 +19,59 @@
 <line class="pr" x1="692" y1="29" x2="710" y2="29"/><text class="lg" x="715" y="33">PRs</text>
 <line class="is" x1="750" y1="29" x2="768" y2="29"/><text class="lg" x="773" y="33">Issues</text>
 <line class="g" x1="42" y1="58.0" x2="802" y2="58.0"/>
-<text class="a" x="36" y="61.0" text-anchor="end">80</text>
+<text class="a" x="36" y="61.0" text-anchor="end">160</text>
 <text class="a" x="808" y="61.0">40</text>
 <line class="g" x1="42" y1="95.5" x2="802" y2="95.5"/>
-<text class="a" x="36" y="98.5" text-anchor="end">60</text>
+<text class="a" x="36" y="98.5" text-anchor="end">120</text>
 <text class="a" x="808" y="98.5">30</text>
 <line class="g" x1="42" y1="133.0" x2="802" y2="133.0"/>
-<text class="a" x="36" y="136.0" text-anchor="end">40</text>
+<text class="a" x="36" y="136.0" text-anchor="end">80</text>
 <text class="a" x="808" y="136.0">20</text>
 <line class="g" x1="42" y1="170.5" x2="802" y2="170.5"/>
-<text class="a" x="36" y="173.5" text-anchor="end">20</text>
+<text class="a" x="36" y="173.5" text-anchor="end">40</text>
 <text class="a" x="808" y="173.5">10</text>
 <line class="g" x1="42" y1="208.0" x2="802" y2="208.0"/>
 <text class="a" x="36" y="211.0" text-anchor="end">0</text>
 <text class="a" x="808" y="211.0">0</text>
 <text class="a" x="8" y="50">commits</text>
 <text class="a" x="832" y="50" text-anchor="end">PRs / issues</text>
-<rect class="bar" x="59.4" y="191.1" width="28.5" height="16.9" rx="2"><title>Week of Sep 28: 9 commits</title></rect>
+<rect class="bar" x="59.4" y="199.6" width="28.5" height="8.4" rx="2"><title>Week of Sep 28: 9 commits</title></rect>
 <text class="a" x="73.7" y="224" text-anchor="middle">Sep 28</text>
-<rect class="bar" x="122.8" y="129.2" width="28.5" height="78.8" rx="2"><title>Week of Oct 05: 42 commits</title></rect>
+<rect class="bar" x="122.8" y="168.6" width="28.5" height="39.4" rx="2"><title>Week of Oct 05: 42 commits</title></rect>
 <text class="a" x="137.0" y="224" text-anchor="middle">Oct 05</text>
-<rect class="bar" x="186.1" y="131.1" width="28.5" height="76.9" rx="2"><title>Week of Oct 12: 41 commits</title></rect>
+<rect class="bar" x="186.1" y="169.6" width="28.5" height="38.4" rx="2"><title>Week of Oct 12: 41 commits</title></rect>
 <text class="a" x="200.3" y="224" text-anchor="middle">Oct 12</text>
-<rect class="bar" x="249.4" y="187.4" width="28.5" height="20.6" rx="2"><title>Week of Oct 19: 11 commits</title></rect>
+<rect class="bar" x="249.4" y="197.7" width="28.5" height="10.3" rx="2"><title>Week of Oct 19: 11 commits</title></rect>
 <text class="a" x="263.7" y="224" text-anchor="middle">Oct 19</text>
-<rect class="bar" x="312.8" y="185.5" width="28.5" height="22.5" rx="2"><title>Week of Oct 26: 12 commits</title></rect>
+<rect class="bar" x="312.8" y="196.8" width="28.5" height="11.2" rx="2"><title>Week of Oct 26: 12 commits</title></rect>
 <text class="a" x="327.0" y="224" text-anchor="middle">Oct 26</text>
-<rect class="bar" x="376.1" y="179.9" width="28.5" height="28.1" rx="2"><title>Week of Nov 02: 15 commits</title></rect>
+<rect class="bar" x="376.1" y="193.9" width="28.5" height="14.1" rx="2"><title>Week of Nov 02: 15 commits</title></rect>
 <text class="a" x="390.3" y="224" text-anchor="middle">Nov 02</text>
-<rect class="bar" x="439.4" y="63.6" width="28.5" height="144.4" rx="2"><title>Week of Nov 09: 77 commits</title></rect>
+<rect class="bar" x="439.4" y="135.8" width="28.5" height="72.2" rx="2"><title>Week of Nov 09: 77 commits</title></rect>
 <text class="a" x="453.7" y="224" text-anchor="middle">Nov 09</text>
-<rect class="bar" x="502.8" y="189.2" width="28.5" height="18.8" rx="2"><title>Week of Nov 16: 10 commits</title></rect>
+<rect class="bar" x="502.8" y="198.6" width="28.5" height="9.4" rx="2"><title>Week of Nov 16: 10 commits</title></rect>
 <text class="a" x="517.0" y="224" text-anchor="middle">Nov 16</text>
-<rect class="bar" x="566.1" y="110.5" width="28.5" height="97.5" rx="2"><title>Week of Nov 23: 52 commits</title></rect>
+<rect class="bar" x="566.1" y="113.3" width="28.5" height="94.7" rx="2"><title>Week of Nov 23: 101 commits</title></rect>
 <text class="a" x="580.3" y="224" text-anchor="middle">Nov 23</text>
-<rect class="bar" x="629.4" y="84.2" width="28.5" height="123.8" rx="2"><title>Week of Nov 30: 66 commits</title></rect>
+<rect class="bar" x="629.4" y="103.0" width="28.5" height="105.0" rx="2"><title>Week of Nov 30: 112 commits</title></rect>
 <text class="a" x="643.7" y="224" text-anchor="middle">Nov 30</text>
-<rect class="bar" x="692.8" y="202.4" width="28.5" height="5.6" rx="2"><title>Week of Dec 07: 3 commits</title></rect>
+<rect class="bar" x="692.8" y="203.3" width="28.5" height="4.7" rx="2"><title>Week of Dec 07: 5 commits</title></rect>
 <text class="a" x="707.0" y="224" text-anchor="middle">Dec 07</text>
-<rect class="bar" x="756.1" y="198.6" width="28.5" height="9.4" rx="2"><title>Week of Dec 14: 5 commits</title></rect>
+<rect class="bar" x="756.1" y="156.4" width="28.5" height="51.6" rx="2"><title>Week of Dec 14: 55 commits</title></rect>
 <text class="a" x="770.3" y="224" text-anchor="middle">Dec 14</text>
-<polyline class="pr" points="73.7,208.0 137.0,208.0 200.3,208.0 263.7,208.0 327.0,193.0 390.3,178.0 453.7,99.2 517.0,204.2 580.3,148.0 643.7,121.8 707.0,193.0 770.3,151.8"/>
+<polyline class="pr" points="73.7,208.0 137.0,208.0 200.3,208.0 263.7,208.0 327.0,208.0 390.3,178.0 453.7,99.2 517.0,204.2 580.3,148.0 643.7,121.8 707.0,193.0 770.3,136.8"/>
 <circle class="dpr" cx="73.7" cy="208.0" r="3"><title>Week of Sep 28: 0 PRs</title></circle>
 <circle class="dpr" cx="137.0" cy="208.0" r="3"><title>Week of Oct 05: 0 PRs</title></circle>
 <circle class="dpr" cx="200.3" cy="208.0" r="3"><title>Week of Oct 12: 0 PRs</title></circle>
 <circle class="dpr" cx="263.7" cy="208.0" r="3"><title>Week of Oct 19: 0 PRs</title></circle>
-<circle class="dpr" cx="327.0" cy="193.0" r="3"><title>Week of Oct 26: 4 PRs</title></circle>
+<circle class="dpr" cx="327.0" cy="208.0" r="3"><title>Week of Oct 26: 0 PRs</title></circle>
 <circle class="dpr" cx="390.3" cy="178.0" r="3"><title>Week of Nov 02: 8 PRs</title></circle>
 <circle class="dpr" cx="453.7" cy="99.2" r="3"><title>Week of Nov 09: 29 PRs</title></circle>
 <circle class="dpr" cx="517.0" cy="204.2" r="3"><title>Week of Nov 16: 1 PRs</title></circle>
 <circle class="dpr" cx="580.3" cy="148.0" r="3"><title>Week of Nov 23: 16 PRs</title></circle>
 <circle class="dpr" cx="643.7" cy="121.8" r="3"><title>Week of Nov 30: 23 PRs</title></circle>
 <circle class="dpr" cx="707.0" cy="193.0" r="3"><title>Week of Dec 07: 4 PRs</title></circle>
-<circle class="dpr" cx="770.3" cy="151.8" r="3"><title>Week of Dec 14: 15 PRs</title></circle>
+<circle class="dpr" cx="770.3" cy="136.8" r="3"><title>Week of Dec 14: 19 PRs</title></circle>
 <polyline class="is" points="73.7,208.0 137.0,208.0 200.3,208.0 263.7,208.0 327.0,208.0 390.3,170.5 453.7,99.2 517.0,208.0 580.3,61.8 643.7,170.5 707.0,178.0 770.3,193.0"/>
 <circle class="dis" cx="73.7" cy="208.0" r="3"><title>Week of Sep 28: 0 issues</title></circle>
 <circle class="dis" cx="137.0" cy="208.0" r="3"><title>Week of Oct 05: 0 issues</title></circle>
