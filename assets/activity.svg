@@ -57,7 +57,7 @@
 <text class="a" x="643.7" y="224" text-anchor="middle">Nov 30</text>
 <rect class="bar" x="692.8" y="203.3" width="28.5" height="4.7" rx="2"><title>Week of Dec 07: 5 commits</title></rect>
 <text class="a" x="707.0" y="224" text-anchor="middle">Dec 07</text>
-<rect class="bar" x="756.1" y="156.4" width="28.5" height="51.6" rx="2"><title>Week of Dec 14: 55 commits</title></rect>
+<rect class="bar" x="756.1" y="147.1" width="28.5" height="60.9" rx="2"><title>Week of Dec 14: 65 commits</title></rect>
 <text class="a" x="770.3" y="224" text-anchor="middle">Dec 14</text>
 <polyline class="pr" points="73.7,208.0 137.0,208.0 200.3,208.0 263.7,208.0 327.0,208.0 390.3,178.0 453.7,99.2 517.0,204.2 580.3,148.0 643.7,121.8 707.0,193.0 770.3,136.8"/>
 <circle class="dpr" cx="73.7" cy="208.0" r="3"><title>Week of Sep 28: 0 PRs</title></circle>
