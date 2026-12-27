@@ -7,19 +7,19 @@
 All my current work, in detail, is in my [Open Source Workbench](https://c5m.ca/oss).
 
 <!--ACTIVITY:START-->
-_Last 30 days: **328** commits, **78** PRs, **70** issues (+58 private contributions)_
+_Last 30 days: **317** commits, **75** PRs, **71** issues (+58 private contributions)_
 
 ![Weekly activity: commits, PRs and issues](assets/activity.svg)
 
 | Project | Commits | PRs | Issues | Last active |
 |---|---:|---:|---:|---|
-| [fboucher/2d6-dungeon-app](https://github.com/fboucher/2d6-dungeon-app) | 135 | 11 | 3 | 8 days ago |
-| [fboucher/pige-mot](https://github.com/fboucher/pige-mot) | 48 | 20 | 28 | yesterday |
-| [fboucher/n8n-nodes-bdp](https://github.com/fboucher/n8n-nodes-bdp) | 26 | 11 | 9 | 24 days ago |
-| [fboucher/bdp-mcp-community](https://github.com/fboucher/bdp-mcp-community) | 29 | 16 | 0 | 10 days ago |
-| [fboucher/behind-my-cloud](https://github.com/fboucher/behind-my-cloud) | 35 | 4 | 0 | 7 days ago |
+| [fboucher/pige-mot](https://github.com/fboucher/pige-mot) | 52 | 22 | 30 | today |
+| [fboucher/2d6-dungeon-app](https://github.com/fboucher/2d6-dungeon-app) | 133 | 11 | 4 | yesterday |
+| [fboucher/bdp-mcp-community](https://github.com/fboucher/bdp-mcp-community) | 28 | 16 | 0 | 11 days ago |
+| [fboucher/n8n-nodes-bdp](https://github.com/fboucher/n8n-nodes-bdp) | 17 | 8 | 7 | 25 days ago |
+| [fboucher/behind-my-cloud](https://github.com/fboucher/behind-my-cloud) | 35 | 4 | 0 | 8 days ago |
 
-<sub>Updated 2026-12-26 by a GitHub Action</sub>
+<sub>Updated 2026-12-27 by a GitHub Action</sub>
 <!--ACTIVITY:END-->
 
 Looking for a nice and fun project to be involve? Look this project I'm looking for help!
